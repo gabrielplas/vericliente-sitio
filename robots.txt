@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Al publicar en producción (www.vericliente.com): permitir y agregar Sitemap con el dominio oficial.
