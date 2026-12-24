@@ -84,7 +84,7 @@ header.top nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .lp-list li::before{content:"";position:absolute;left:0;top:.42em;width:.85rem;height:.85rem;border-radius:3px;background:var(--violet)}
 .lp-terms{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.5rem}
 .lp-terms span{font-size:.84rem;font-weight:500;padding:.4rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
-.lp-disclaimer{margin-top:1rem;font-size:.8rem;line-height:1.55;color:var(--muted);max-width:60ch}
+.lp-disclaimer{margin-top:1.8rem;font-size:.8rem;line-height:1.55;color:var(--muted);max-width:60ch}
 form.lp-form h3{grid-column:1/-1;font-size:1.15rem}
 form.lp-form .lp-form-intro{grid-column:1/-1;font-size:.9rem;color:var(--muted);margin-top:-.4rem}
 form.lp-form fieldset{grid-column:1/-1;border:0;border-top:1px solid var(--line);margin:.3rem 0 0;padding:1rem 0 0;display:grid;gap:.9rem;min-width:0}
